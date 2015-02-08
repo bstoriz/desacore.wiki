@@ -15,4 +15,4 @@ SPACE - Shoot
 
 R - Reload
 
-T - Toggle stats
+E - Toggle stats
